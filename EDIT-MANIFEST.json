@@ -1,0 +1,334 @@
+[
+  {
+    "id": "itex",
+    "duration": 5.3,
+    "fps": 30,
+    "width": 720,
+    "height": 1280,
+    "shots": [
+      {
+        "source": "C2935.MP4",
+        "in": 0.05,
+        "duration": 1.7666666666666666,
+        "first_frame": 1,
+        "frames": 53
+      },
+      {
+        "source": "C2999.MP4",
+        "in": 0.05,
+        "duration": 1.8,
+        "first_frame": 54,
+        "frames": 54
+      },
+      {
+        "source": "C3049.MP4",
+        "in": 0.02,
+        "duration": 0.9,
+        "first_frame": 108,
+        "frames": 27
+      },
+      {
+        "source": "C3076.MP4",
+        "in": 0.05,
+        "duration": 0.8333333333333334,
+        "first_frame": 135,
+        "frames": 25
+      }
+    ],
+    "bytes": 2044594,
+    "grade": {
+      "contrast": 1.045,
+      "saturation": 1.055,
+      "lift": 0.009,
+      "warm": 0.004,
+      "cool": 0.007,
+      "gamma": 1.0
+    }
+  },
+  {
+    "id": "hepiq",
+    "duration": 6.0,
+    "fps": 30,
+    "width": 720,
+    "height": 1280,
+    "shots": [
+      {
+        "source": "C3916.MP4",
+        "in": 0.08,
+        "duration": 1.7666666666666666,
+        "first_frame": 1,
+        "frames": 53
+      },
+      {
+        "source": "C3934.MP4",
+        "in": 0.1,
+        "duration": 1.3,
+        "first_frame": 54,
+        "frames": 39
+      },
+      {
+        "source": "C3995.MP4",
+        "in": 0.02,
+        "duration": 0.7666666666666667,
+        "first_frame": 93,
+        "frames": 23
+      },
+      {
+        "source": "C3995.MP4",
+        "in": 1.28,
+        "duration": 0.6,
+        "first_frame": 116,
+        "frames": 18
+      },
+      {
+        "source": "C4046.MP4",
+        "in": 0.08,
+        "duration": 1.5666666666666667,
+        "first_frame": 134,
+        "frames": 47
+      }
+    ],
+    "bytes": 2352814,
+    "grade": {
+      "contrast": 1.035,
+      "saturation": 1.025,
+      "lift": 0.012,
+      "warm": 0.006,
+      "cool": 0.001,
+      "gamma": 1.01
+    }
+  },
+  {
+    "id": "women-tech",
+    "duration": 5.9,
+    "fps": 30,
+    "width": 720,
+    "height": 1280,
+    "shots": [
+      {
+        "source": "C4156.MP4",
+        "in": 0.0,
+        "duration": 1.4,
+        "first_frame": 1,
+        "frames": 42
+      },
+      {
+        "source": "C4241.MP4",
+        "in": 0.04,
+        "duration": 0.8666666666666667,
+        "first_frame": 43,
+        "frames": 26
+      },
+      {
+        "source": "C4286.MP4",
+        "in": 0.07,
+        "duration": 2.2666666666666666,
+        "first_frame": 69,
+        "frames": 68
+      },
+      {
+        "source": "C4315.MP4",
+        "in": 0.03,
+        "duration": 1.3666666666666667,
+        "first_frame": 137,
+        "frames": 41
+      }
+    ],
+    "bytes": 2347177,
+    "grade": {
+      "contrast": 1.035,
+      "saturation": 1.005,
+      "lift": 0.015,
+      "warm": 0.008,
+      "cool": 0.001,
+      "gamma": 1.01
+    }
+  },
+  {
+    "id": "mslab-cut",
+    "duration": 5.033333333333333,
+    "fps": 30,
+    "width": 1280,
+    "height": 720,
+    "shots": [
+      {
+        "source": "C6500.MP4",
+        "in": 0.06,
+        "duration": 1.3666666666666667,
+        "first_frame": 1,
+        "frames": 41
+      },
+      {
+        "source": "C6582.MP4",
+        "in": 0,
+        "duration": 0.4666666666666667,
+        "first_frame": 42,
+        "frames": 14
+      },
+      {
+        "source": "C6588.MP4",
+        "in": 0.06,
+        "duration": 1.8333333333333333,
+        "first_frame": 56,
+        "frames": 55
+      },
+      {
+        "source": "C6685.MP4",
+        "in": 0.02,
+        "duration": 1.3666666666666667,
+        "first_frame": 111,
+        "frames": 41
+      }
+    ],
+    "bytes": 2118570,
+    "grade": {
+      "contrast": 1.045,
+      "saturation": 1.02,
+      "lift": 0.018,
+      "warm": 0.002,
+      "cool": 0.007,
+      "gamma": 1.01
+    }
+  },
+  {
+    "id": "futtalks",
+    "duration": 12.64,
+    "fps": 25,
+    "width": 720,
+    "height": 1280,
+    "shots": [
+      {
+        "source": "MVI_3521.MP4",
+        "in": 0.1,
+        "duration": 2.08,
+        "first_frame": 1,
+        "frames": 52
+      },
+      {
+        "source": "MVI_3459.MP4",
+        "in": 0.1,
+        "duration": 2.16,
+        "first_frame": 53,
+        "frames": 54
+      },
+      {
+        "source": "MVI_3540.MP4",
+        "in": 0.12,
+        "duration": 1.76,
+        "first_frame": 107,
+        "frames": 44
+      },
+      {
+        "source": "MVI_3546.MP4",
+        "in": 0.12,
+        "duration": 1.88,
+        "first_frame": 151,
+        "frames": 47
+      },
+      {
+        "source": "MVI_3558.MP4",
+        "in": 0.45,
+        "duration": 2.64,
+        "first_frame": 198,
+        "frames": 66
+      },
+      {
+        "source": "MVI_3558.MP4",
+        "in": 7.8,
+        "duration": 2.12,
+        "first_frame": 264,
+        "frames": 53
+      }
+    ],
+    "bytes": 4948856,
+    "grade": {
+      "contrast": 1.035,
+      "saturation": 0.98,
+      "lift": 0.005,
+      "warm": 0.001,
+      "cool": 0.009,
+      "gamma": 1.0
+    }
+  },
+  {
+    "id": "fire-gym",
+    "duration": 16.5,
+    "fps": 30,
+    "width": 720,
+    "height": 1280,
+    "shots": [
+      {
+        "source": "C5330.MP4",
+        "in": 0.2,
+        "duration": 1.4666666666666666,
+        "first_frame": 1,
+        "frames": 44
+      },
+      {
+        "source": "C5286.MP4",
+        "in": 0.35,
+        "duration": 1.0333333333333334,
+        "first_frame": 45,
+        "frames": 31
+      },
+      {
+        "source": "C5271.MP4",
+        "in": 0.15,
+        "duration": 1.6666666666666667,
+        "first_frame": 76,
+        "frames": 50
+      },
+      {
+        "source": "C5276.MP4",
+        "in": 0.45,
+        "duration": 1.8666666666666667,
+        "first_frame": 126,
+        "frames": 56
+      },
+      {
+        "source": "C5266.MP4",
+        "in": 0.25,
+        "duration": 2.5,
+        "first_frame": 182,
+        "frames": 75
+      },
+      {
+        "source": "C5312.MP4",
+        "in": 0.55,
+        "duration": 2.8666666666666667,
+        "first_frame": 257,
+        "frames": 86
+      },
+      {
+        "source": "C5366.MP4",
+        "in": 0.3,
+        "duration": 1.4666666666666666,
+        "first_frame": 343,
+        "frames": 44
+      },
+      {
+        "source": "C5363.MP4",
+        "in": 0.9,
+        "duration": 2.966666666666667,
+        "first_frame": 387,
+        "frames": 89
+      },
+      {
+        "source": "C5271.MP4",
+        "in": 2.05,
+        "duration": 0.6666666666666666,
+        "first_frame": 476,
+        "frames": 20
+      }
+    ],
+    "bytes": 6461549,
+    "grade": {
+      "contrast": 1.04,
+      "saturation": 1.045,
+      "lift": 0.024,
+      "warm": 0.009,
+      "cool": 0.012,
+      "gamma": 1.02
+    }
+  }
+]
